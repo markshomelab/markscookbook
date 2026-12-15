@@ -1,27 +1,28 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap');
 
 /* ============================= */
-/* Theme: Heirloom               */
+/* Theme: Vintage, Cinzel + EB Garamond */
 /* ============================= */
 
 :root {
-  --background-color: #f7f1e8;
-  --text-color: #2b2522;
-  --title-color: #2b2522;
-  --heading-color: #9c3d23;
-  --accent-color: #d9c3a5;
-  --hover-color: #c2522f;
-  --nav-text-color: #5b4a3e;
+  --background-color: #efe4cc;
+  --text-color: #3a2a1e;
+  --title-color: #b4462b;
+  --heading-color: #b4462b;
+  --label-color: #6d7b33;
+  --accent-color: #c89b3c;
+  --hover-color: #6d7b33;
+  --nav-text-color: #3a2a1e;
 
-  --card-background: #fffdf9;
-  --card-background-hover: #fffdf9;
-  --card-border: #eadfce;
-  --card-shadow: rgba(80, 50, 20, 0.07);
+  --card-background: #fffaf0;
+  --card-background-hover: #fffaf0;
+  --card-border: #e0cfa9;
+  --card-shadow: rgba(90, 60, 20, 0.12);
 
-  --meta-text-color: #7a6a5c;
+  --meta-text-color: #6d5a44;
 
-  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
-  --font-body: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-display: 'Cinzel', 'Trajan Pro', Georgia, serif;
+  --font-body: 'EB Garamond', Garamond, Georgia, 'Times New Roman', serif;
 }
 
 html,
@@ -32,9 +33,11 @@ body {
 
 body {
   font-family: var(--font-body);
-  font-size: 18px;
+  font-size: 19px;
   line-height: 1.7;
   background-color: var(--background-color);
+  background-image: radial-gradient(rgba(120, 80, 30, 0.05) 1px, transparent 1px);
+  background-size: 6px 6px;
   color: var(--text-color);
   padding: 2.5em 1.5em;
   max-width: 880px;
@@ -45,12 +48,12 @@ body {
 h1,
 h2 {
   font-family: var(--font-display);
-  font-weight: 600;
-  letter-spacing: -0.01em;
+  font-weight: 500;
+  letter-spacing: 0.04em;
 }
 
 h1 {
-  font-size: 2.8em;
+  font-size: 3em;
   line-height: 1.15;
   text-align: center;
   margin: 0.6em 0 0.5em;
@@ -62,7 +65,7 @@ h2 {
   line-height: 1.25;
   margin-top: 0;
   margin-bottom: 0.6em;
-  border-bottom: 1px solid var(--accent-color);
+  border-bottom: 3px double var(--heading-color);
   padding-bottom: 0.3em;
   color: var(--heading-color);
 }
@@ -73,9 +76,9 @@ h3 {
   font-size: 0.8em;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.2em;
   margin: 1.4em 0 0.3em 0;
-  color: var(--heading-color);
+  color: var(--label-color);
 }
 
 p,
@@ -114,7 +117,7 @@ a:hover {
 .card {
   background: var(--card-background);
   border: 1px solid var(--card-border);
-  border-radius: 6px;
+  border-radius: 3px;
   box-sizing: border-box;
   transition: background-color 0.2s ease;
 }
@@ -126,14 +129,17 @@ a:hover {
 .recipe-card {
   padding: 40px 48px;
   margin: 48px auto;
-  box-shadow: 0 1px 2px var(--card-shadow), 0 8px 24px var(--card-shadow);
+  border-top: 6px solid var(--heading-color);
+  box-shadow: 2px 3px 0 var(--card-border), 0 6px 18px var(--card-shadow);
+  /* faint blue rules, like an index card */
+  background-image: repeating-linear-gradient(transparent 0 31.3px, rgba(100, 140, 190, 0.13) 31.3px 32.3px);
 }
 
 /* Serves / Prep Time / Cook Time line */
 .recipe-card > p:first-of-type strong {
   font-weight: 400;
-  font-size: 0.85em;
-  letter-spacing: 0.03em;
+  font-style: italic;
+  font-size: 0.95em;
   color: var(--meta-text-color);
 }
 
@@ -157,7 +163,7 @@ a:hover {
   font-style: italic;
   line-height: 1.75;
   text-align: center;
-  color: #4a3f38;
+  color: var(--text-color);
   background: transparent;
   border: none;
 }
@@ -192,23 +198,33 @@ a:hover {
   padding: 1.4em 1.5em;
   text-decoration: none;
   color: inherit;
-  box-shadow: 0 1px 2px var(--card-shadow);
+  border-top: 5px solid var(--accent-color);
+  box-shadow: 2px 3px 0 var(--card-border);
   transition: box-shadow 0.2s ease, transform 0.15s ease;
   cursor: pointer;
 }
 
 .chapter-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px var(--card-shadow);
+  box-shadow: 2px 3px 0 var(--card-border), 0 6px 18px var(--card-shadow);
+}
+
+/* rotate mustard, avocado and tomato across the chapter cards */
+.chapter-card:nth-child(3n + 2) {
+  border-top-color: var(--label-color);
+}
+
+.chapter-card:nth-child(3n) {
+  border-top-color: var(--heading-color);
 }
 
 .chapter-card h3 {
   font-family: var(--font-display);
   font-size: 1.35em;
-  font-weight: 600;
+  font-weight: 500;
   text-transform: none;
-  letter-spacing: -0.01em;
-  line-height: 1.2;
+  letter-spacing: 0.03em;
+  line-height: 1.25;
   margin: 0 0 0.3em 0;
   color: var(--title-color);
 }
@@ -217,8 +233,8 @@ a:hover {
   margin: 0 0 0.7em 0;
   font-size: 0.8em;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--meta-text-color);
+  letter-spacing: 0.18em;
+  color: var(--label-color);
 }
 
 .chapter-preview {
@@ -290,8 +306,8 @@ a:hover {
   padding: 0.6em 0;
   font-size: 0.95em;
   line-height: 1.8;
-  border-top: 1px solid var(--accent-color);
-  border-bottom: 1px solid var(--accent-color);
+  border-top: 2px solid var(--accent-color);
+  border-bottom: 2px solid var(--accent-color);
 }
 
 .site-nav .nav-item {
@@ -348,7 +364,11 @@ a:hover {
   }
 
   h1 {
-    font-size: 2.2em;
+    font-size: 2em;
+  }
+
+  h2 {
+    font-size: 1.4em;
   }
 
   .recipe-card {
