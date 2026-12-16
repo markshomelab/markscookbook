@@ -128,7 +128,8 @@ a:hover {
 
 .recipe-card {
   padding: 40px 48px;
-  margin: 48px auto;
+  position: relative;
+  margin: 72px auto;
   border-top: 6px solid var(--heading-color);
   box-shadow: 2px 3px 0 var(--card-border), 0 6px 18px var(--card-shadow);
   /* faint blue rules, like an index card */
@@ -162,7 +163,7 @@ a:hover {
   font-size: 1.15em;
   font-style: italic;
   line-height: 1.75;
-  text-align: center;
+  text-align: left;
   color: var(--text-color);
   background: transparent;
   border: none;
@@ -174,6 +175,18 @@ a:hover {
 
 .intro p {
   margin: 0;
+}
+
+/* Drop cap, like the opening of a chapter in an old book */
+.intro p::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 4.1em;
+  line-height: 0.85;
+  margin: 0.06em 0.1em 0 0;
+  color: var(--heading-color);
 }
 
 .intro em {
@@ -373,7 +386,11 @@ a:hover {
 
   .recipe-card {
     padding: 28px 24px;
-    margin: 32px auto;
+    margin: 56px auto;
+  }
+
+  .recipe-card + .recipe-card::before {
+    top: -34px; /* half the 56px gap plus the 6px top border */
   }
 
   .chapter-grid {
@@ -385,3 +402,40 @@ a:hover {
 #spice-banner:empty {
   display: none;
 }
+
+/* ============================= */
+/* Ornamental dividers           */
+/* ============================= */
+
+/* A fleuron between two thin gold rules */
+h1::after,
+.recipe-card + .recipe-card::before {
+  content: "\2766";
+  display: block;
+  font-family: var(--font-body);
+  font-size: 1.3rem;
+  line-height: 1;
+  letter-spacing: 0;
+  text-align: center;
+  color: var(--accent-color);
+  background:
+    linear-gradient(to right, transparent, var(--accent-color) 40%, transparent 47%, transparent 53%, var(--accent-color) 60%, transparent)
+    center / 100% 1px no-repeat;
+}
+
+/* Under the main title */
+h1::after {
+  width: 260px;
+  max-width: 70%;
+  margin: 0.35em auto 0;
+}
+
+/* Between recipes: centered in the gap above each card after the first */
+.recipe-card + .recipe-card::before {
+  position: absolute;
+  left: 25%;
+  right: 25%;
+  top: -42px; /* half the 72px gap plus the 6px top border */
+  transform: translateY(-50%);
+}
+
