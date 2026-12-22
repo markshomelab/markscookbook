@@ -455,14 +455,12 @@ body:has(.chapter-grid) h1::before {
   background: url("img/crest.svg") center / contain no-repeat;
 }
 
-/* Recipe Index: fill the empty banner with scattered spices */
+/* Recipe Index: fill the empty banner with an open cookbook between laurel garlands */
 #spice-banner:empty {
   display: block;
   width: 100%;
-  height: 120px;
-  background: url("img/spice-banner.svg") left center / auto 100% repeat-x;
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
-  mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+  height: 150px;
+  background: url("img/spice-banner.svg") center / contain no-repeat;
 }
 
 .hero h1 {
@@ -479,8 +477,8 @@ body:has(.chapter-grid) h1::before {
   position: absolute;
   top: 1.1em;
   right: 1.1em;
-  width: 52px;
-  height: 52px;
+  width: 56px;
+  height: 56px;
   background: center / contain no-repeat;
   opacity: 0.9;
   transition: transform 0.35s ease;
@@ -508,9 +506,9 @@ body:has(.chapter-grid) h1::before {
 body:has(.recipe-card) h1::before {
   content: "";
   display: block;
-  width: 64px;
-  height: 64px;
-  margin: 0 auto 0.2em;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 0.15em;
   background: center / contain no-repeat;
 }
 
