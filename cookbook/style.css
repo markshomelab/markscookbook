@@ -439,3 +439,136 @@ h1::after {
   transform: translateY(-50%);
 }
 
+
+/* ============================= */
+/* Illustrations                 */
+/* ============================= */
+
+/* Homepage crest: a steaming pot inside a laurel wreath */
+body:has(.chapter-grid) h1::before {
+  content: "";
+  display: block;
+  width: 240px;
+  height: 164px;
+  max-width: 70%;
+  margin: 0 auto 0.15em;
+  background: url("img/crest.svg") center / contain no-repeat;
+}
+
+/* Recipe Index: fill the empty banner with scattered spices */
+#spice-banner:empty {
+  display: block;
+  width: 100%;
+  height: 120px;
+  background: url("img/spice-banner.svg") left center / auto 100% repeat-x;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+}
+
+.hero h1 {
+  margin-top: 0.2em;
+}
+
+/* Chapter icons on the homepage cards */
+.chapter-card {
+  position: relative;
+}
+
+.chapter-card::after {
+  content: "";
+  position: absolute;
+  top: 1.1em;
+  right: 1.1em;
+  width: 52px;
+  height: 52px;
+  background: center / contain no-repeat;
+  opacity: 0.9;
+  transition: transform 0.35s ease;
+}
+
+.chapter-card:hover::after {
+  transform: rotate(-8deg) scale(1.08);
+}
+
+.chapter-card h3 {
+  padding-right: 60px;
+}
+
+.chapter-card[href^="1"]::after { background-image: url("img/icon-breakfast.svg"); }
+.chapter-card[href^="2"]::after { background-image: url("img/icon-entrees.svg"); }
+.chapter-card[href^="3"]::after { background-image: url("img/icon-grains.svg"); }
+.chapter-card[href^="4"]::after { background-image: url("img/icon-sides.svg"); }
+.chapter-card[href^="5"]::after { background-image: url("img/icon-sauces.svg"); }
+.chapter-card[href^="6"]::after { background-image: url("img/icon-seasonings.svg"); }
+.chapter-card[href^="7"]::after { background-image: url("img/icon-breads.svg"); }
+.chapter-card[href^="8"]::after { background-image: url("img/icon-desserts.svg"); }
+
+/* The same icon above each chapter page title. A chapter page is the one
+   whose own nav entry is plain text rather than a link. */
+body:has(.recipe-card) h1::before {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 0.2em;
+  background: center / contain no-repeat;
+}
+
+body:has(.recipe-card):not(:has(.site-nav a[href="1breakfast.html"])) h1::before { background-image: url("img/icon-breakfast.svg"); }
+body:has(.recipe-card):not(:has(.site-nav a[href="2entrees.html"])) h1::before { background-image: url("img/icon-entrees.svg"); }
+body:has(.recipe-card):not(:has(.site-nav a[href="3grains.html"])) h1::before { background-image: url("img/icon-grains.svg"); }
+body:has(.recipe-card):not(:has(.site-nav a[href="4sides.html"])) h1::before { background-image: url("img/icon-sides.svg"); }
+body:has(.recipe-card):not(:has(.site-nav a[href="5sauces.html"])) h1::before { background-image: url("img/icon-sauces.svg"); }
+body:has(.recipe-card):not(:has(.site-nav a[href="6seasonings.html"])) h1::before { background-image: url("img/icon-seasonings.svg"); }
+body:has(.recipe-card):not(:has(.site-nav a[href="7breads.html"])) h1::before { background-image: url("img/icon-breads.svg"); }
+body:has(.recipe-card):not(:has(.site-nav a[href="8desserts.html"])) h1::before { background-image: url("img/icon-desserts.svg"); }
+
+/* Pull the first recipe a little closer to the nav */
+.recipe-card:first-of-type {
+  margin-top: 40px;
+}
+
+/* Little leaves instead of dots in ingredient and note lists */
+.recipe-card ul {
+  list-style-image: url("img/leaf.svg");
+}
+
+/* ============================= */
+/* Motion (skipped entirely when the reader asks for reduced motion) */
+/* ============================= */
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Title, crest and nav settle in when a page opens */
+  h1,
+  .site-nav,
+  .intro {
+    animation: settle 0.9s ease-out both;
+  }
+
+  .site-nav { animation-delay: 0.12s; }
+  .intro { animation-delay: 0.24s; }
+
+  /* Cards rise gently into place as you scroll to them.
+     Uses scroll-driven animation where the browser supports it;
+     elsewhere the cards simply appear as before. */
+  @supports (animation-timeline: view()) {
+    .recipe-card,
+    .chapter-card,
+    .index-chapter-heading,
+    .recipe-index-grid {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+
+@keyframes settle {
+  from { opacity: 0; translate: 0 10px; }
+  to   { opacity: 1; translate: 0 0; }
+}
+
+@keyframes rise {
+  from { opacity: 0; translate: 0 28px; }
+  to   { opacity: 1; translate: 0 0; }
+}
