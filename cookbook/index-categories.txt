@@ -1,0 +1,641 @@
+# CATEGORIES FOR THE A TO Z INDEX
+#
+# After changing this file, or adding, renaming or renumbering a recipe, run:
+#     python build_index.py
+#
+# Recipes are listed by the name part of their link, without the number.
+# For <h2 id="2.9-chicken-tinga"> write: chicken-tinga
+# Order does not matter; the script sorts everything.
+# Add a short note in parentheses after a recipe to print it beside the entry.
+
+# ---------- HEADINGS ----------
+
+[American classics]
+american-spaghetti-carbonara
+blt-pasta
+broccoli-casserole
+classic-burger-sauce
+corn-pudding
+franks-and-beans
+goat-brownies--greatest-of-all-time
+knorr-spinach-dip
+peach-cobbler
+poolish-hamburger-buns
+the-best-pancakes
+ultimate-chocolate-chunk-cookies
+
+[Appetizers and snacks]
+avocado-salmon-mousse
+golden-gazpacho-with-peaches-and-tomatoes
+herbed-oyster-crackers
+knorr-spinach-dip
+spinach-bars
+
+[Apricots]
+apricot-white-chocolate-scones
+
+[Artichokes]
+artichoke-rice-salad
+
+[Avocado]
+avocado-salmon-mousse
+
+[Bacon and pancetta]
+american-spaghetti-carbonara
+beef-braised-in-red-wine
+blt-pasta
+breakfast-strata
+chicken-marsala
+franks-and-beans
+german-style-warm-potato-salad
+irish-beef-stew-with-stout
+southwestern-cauliflower-salad
+
+[Beans]
+corn-and-black-bean-salad
+franks-and-beans
+
+[Beef]
+beef-braised-in-red-wine
+egg-roll-in-a-bowl
+gochujang-garlic-noodles
+hearty-tomato-basil-meat-sauce
+irish-beef-stew-with-stout
+miso-braised-beef
+taco-burrito-beef
+
+[Bok choy]
+gochujang-garlic-noodles
+
+[Braises]
+beef-braised-in-red-wine
+chicken-cacciatore
+miso-braised-beef
+saba-braised-lamb-shanks
+see also: Soups and stews
+
+[Breads and rolls]
+banh-mi-baguettes
+ciabatta
+flour-tortillas
+italian-seeded-submarine-hoagie-rolls
+poolish-hamburger-buns
+
+[Breakfast and brunch]
+apricot-white-chocolate-scones
+breakfast-sausage
+breakfast-strata
+breakfast-tart-pommes-anna
+cabbage-egg-bhurji
+fishermans-shakshuka
+spinach-bars
+the-best-pancakes
+
+[British]
+apricot-white-chocolate-scones
+devonshire-clotted-cream
+devonshire-clotted-cream-fudge
+
+[Broccoli]
+broccoli-casserole
+broccoli-cheddar-soup
+
+[Burger buns and sauce]
+classic-burger-sauce
+poolish-hamburger-buns
+
+[Butternut squash]
+creamy-ham-and-butternut-squash-spaghetti
+
+[Cabbage]
+cabbage-egg-bhurji
+chipotle-coleslaw
+crispy-asian-cabbage-and-herb-salad
+egg-roll-in-a-bowl
+pikliz-spicy-pickled-haitian-slaw
+
+[Capers]
+chicken-piccata
+tartar-sauce
+
+[Caribbean]
+haitian-pork-griot
+pikliz-spicy-pickled-haitian-slaw
+trini-chinese-chicken
+
+[Casseroles and bakes]
+breakfast-strata
+broccoli-casserole
+corn-pudding
+gringo-chicken-enchiladas
+
+[Cauliflower]
+southwestern-cauliflower-salad
+
+[Cheese]
+american-spaghetti-carbonara
+breakfast-strata
+breakfast-tart-pommes-anna
+broccoli-casserole
+broccoli-cheddar-soup
+creamy-ham-and-butternut-squash-spaghetti
+gringo-chicken-enchiladas
+spinach-bars
+
+[Chicken]
+chicken-cacciatore
+chicken-dijon
+chicken-marsala
+chicken-piccata
+chicken-sausage-peppers-and-potatoes
+chicken-tinga
+gringo-chicken-enchiladas
+jiang-you-ji-soy-sauce-chicken
+trini-chinese-chicken
+
+[Chiles]
+berbere-spice-mix
+cabbage-egg-bhurji
+gringo-chicken-enchiladas
+jiang-you-ji-soy-sauce-chicken
+mexican-rice
+miso-braised-beef
+nuoc-cham-vietnamese-dipping-sauce
+xiang-la-jiang-fragrant-spicy-sauce
+see also: Chipotle peppers; Scotch bonnet peppers
+
+[Chinese and Chinese-inspired]
+egg-roll-in-a-bowl
+jiang-you-ji-soy-sauce-chicken
+stir-fry-sauce
+trini-chinese-chicken
+xiang-la-jiang-fragrant-spicy-sauce
+
+[Chipotle peppers]
+chicken-tinga
+chipotle-coleslaw
+southwestern-cauliflower-salad
+
+[Chocolate]
+apricot-white-chocolate-scones
+goat-brownies--greatest-of-all-time
+ultimate-chocolate-chunk-cookies
+
+[Clams]
+linguini-with-clam-sauce
+
+[Clotted cream]
+devonshire-clotted-cream
+devonshire-clotted-cream-fudge
+
+[Corn]
+corn-and-black-bean-salad
+corn-pudding
+summer-salad-with-escarole-fennel-and-sweet-corn
+
+[Crème fraîche]
+blt-pasta
+homemade-creme-fraiche
+salmon-and-leek-pasta-with-creme-fraiche
+
+[Cucumbers]
+dill-pickles
+golden-gazpacho-with-peaches-and-tomatoes
+
+[Desserts]
+apricot-white-chocolate-scones
+devonshire-clotted-cream-fudge
+easy-creme-brulee
+easy-wine-cake
+goat-brownies--greatest-of-all-time
+peach-cobbler
+ultimate-chocolate-chunk-cookies
+
+[Dips and dipping sauces]
+corn-and-black-bean-salad
+knorr-spinach-dip
+nuoc-cham-vietnamese-dipping-sauce
+xiang-la-jiang-fragrant-spicy-sauce
+
+[Dressings, salad]
+champagne-vinaigrette-with-mustard-and-shallot
+miso-ginger-dressing
+vietnamese-style-peanut-dressing
+
+[Eggs]
+american-spaghetti-carbonara
+breakfast-strata
+breakfast-tart-pommes-anna
+cabbage-egg-bhurji
+fishermans-shakshuka
+
+[Escarole]
+summer-salad-with-escarole-fennel-and-sweet-corn
+
+[Ethiopian]
+berbere-spice-mix
+
+[Fennel]
+summer-salad-with-escarole-fennel-and-sweet-corn
+
+[Fish and seafood]
+avocado-salmon-mousse
+fishermans-shakshuka
+italian-baked-fish
+linguini-with-clam-sauce
+pan-seared-teriyaki-salmon
+salmon-and-leek-pasta-with-creme-fraiche
+see also: Clams; Salmon; Sardines
+
+[French and French-inspired]
+breakfast-tart-pommes-anna
+chicken-dijon
+easy-creme-brulee
+homemade-creme-fraiche
+
+[German]
+german-style-warm-potato-salad
+
+[Gochujang]
+gochujang-garlic-noodles
+
+[Greek]
+greek-seasoning
+
+[Ham]
+creamy-ham-and-butternut-squash-spaghetti
+
+[Hot dogs]
+franks-and-beans
+
+[Indian]
+cabbage-egg-bhurji
+
+[Irish]
+irish-beef-stew-with-stout
+
+[Italian and Italian-American]
+american-spaghetti-carbonara
+beef-braised-in-red-wine
+chicken-cacciatore
+chicken-marsala
+chicken-piccata
+chicken-sausage-peppers-and-potatoes
+ciabatta
+creamy-ham-and-butternut-squash-spaghetti
+hearty-tomato-basil-meat-sauce
+italian-baked-fish
+italian-seasoning
+italian-seeded-submarine-hoagie-rolls
+linguini-with-clam-sauce
+marcella-hazans-tomato-sauce-with-onion-and-butter
+
+[Japanese and Japanese-inspired]
+kewpie-style-japanese-mayonnaise
+miso-braised-beef
+miso-ginger-dressing
+pan-seared-teriyaki-salmon
+sushi-rice
+sushi-su
+teriyaki-marinade-and-glaze
+
+[Korean]
+gochujang-garlic-noodles
+
+[Lamb]
+saba-braised-lamb-shanks
+
+[Leeks]
+salmon-and-leek-pasta-with-creme-fraiche
+
+[Mayonnaise]
+homemade-mayonnaise
+kewpie-style-japanese-mayonnaise
+
+[Mexican and Tex-Mex]
+chicken-tinga
+chipotle-coleslaw
+corn-and-black-bean-salad
+flour-tortillas
+gringo-chicken-enchiladas
+mexican-rice
+southwestern-cauliflower-salad
+taco-burrito-beef
+taco-seasoning
+
+[Middle Eastern]
+arabian-baharat
+fishermans-shakshuka
+zaatar--levantine-spice-blend
+
+[Miso]
+miso-braised-beef
+miso-ginger-dressing
+
+[Mushrooms]
+chicken-cacciatore
+chicken-marsala
+miso-braised-beef
+spinach-bars
+
+[Mustard]
+champagne-vinaigrette-with-mustard-and-shallot
+chicken-dijon
+german-style-warm-potato-salad
+
+[Noodles]
+gochujang-garlic-noodles
+see also: Pasta and pasta sauces
+
+[Olives]
+artichoke-rice-salad
+gringo-chicken-enchiladas
+
+[Onions]
+breakfast-tart-pommes-anna
+marcella-hazans-tomato-sauce-with-onion-and-butter
+
+[Pasta and pasta sauces]
+american-spaghetti-carbonara
+blt-pasta
+creamy-ham-and-butternut-squash-spaghetti
+hearty-tomato-basil-meat-sauce
+linguini-with-clam-sauce
+marcella-hazans-tomato-sauce-with-onion-and-butter
+salmon-and-leek-pasta-with-creme-fraiche
+see also: Noodles
+
+[Peaches]
+golden-gazpacho-with-peaches-and-tomatoes
+peach-cobbler
+
+[Peanuts]
+crispy-asian-cabbage-and-herb-salad
+vietnamese-style-peanut-dressing
+
+[Peppers, sweet]
+chicken-sausage-peppers-and-potatoes
+corn-and-black-bean-salad
+fishermans-shakshuka
+haitian-pork-griot
+
+[Pickles and pickled vegetables]
+banh-mi-with-pork-belly-vietnamese-sandwich
+dill-pickles
+pikliz-spicy-pickled-haitian-slaw
+
+[Pork]
+banh-mi-with-pork-belly-vietnamese-sandwich
+breakfast-sausage
+haitian-pork-griot
+see also: Bacon and pancetta; Ham; Hot dogs; Sausage
+
+[Potatoes]
+breakfast-tart-pommes-anna
+chicken-sausage-peppers-and-potatoes
+german-style-warm-potato-salad
+
+[Quick dishes (30 minutes or less)]
+cabbage-egg-bhurji
+chicken-dijon
+chicken-piccata
+corn-and-black-bean-salad
+crispy-asian-cabbage-and-herb-salad
+egg-roll-in-a-bowl
+fishermans-shakshuka
+franks-and-beans
+gochujang-garlic-noodles
+italian-baked-fish
+linguini-with-clam-sauce
+pan-seared-teriyaki-salmon (with glaze already made)
+salmon-and-leek-pasta-with-creme-fraiche
+summer-salad-with-escarole-fennel-and-sweet-corn
+taco-burrito-beef
+the-best-pancakes
+
+[Rice]
+artichoke-rice-salad
+mexican-rice
+sushi-rice
+
+[Salads and slaws]
+artichoke-rice-salad
+chipotle-coleslaw
+corn-and-black-bean-salad
+crispy-asian-cabbage-and-herb-salad
+german-style-warm-potato-salad
+pikliz-spicy-pickled-haitian-slaw
+southwestern-cauliflower-salad
+summer-salad-with-escarole-fennel-and-sweet-corn
+see also: Dressings, salad
+
+[Salmon]
+avocado-salmon-mousse
+pan-seared-teriyaki-salmon
+salmon-and-leek-pasta-with-creme-fraiche
+
+[Sandwiches and sandwich breads]
+banh-mi-baguettes
+banh-mi-with-pork-belly-vietnamese-sandwich
+italian-seeded-submarine-hoagie-rolls
+
+[Sardines]
+fishermans-shakshuka
+
+[Sauces and condiments]
+classic-burger-sauce
+hearty-tomato-basil-meat-sauce
+homemade-mayonnaise
+kewpie-style-japanese-mayonnaise
+marcella-hazans-tomato-sauce-with-onion-and-butter
+nuoc-cham-vietnamese-dipping-sauce
+pikliz-spicy-pickled-haitian-slaw
+stir-fry-sauce
+sushi-su
+tartar-sauce
+teriyaki-marinade-and-glaze
+xiang-la-jiang-fragrant-spicy-sauce
+see also: Dressings, salad
+
+[Sausage]
+breakfast-sausage
+breakfast-strata
+chicken-sausage-peppers-and-potatoes
+
+[Scotch bonnet peppers]
+haitian-pork-griot
+pikliz-spicy-pickled-haitian-slaw
+trini-chinese-chicken
+
+[Side dishes]
+broccoli-casserole
+corn-pudding
+mexican-rice
+see also: Salads and slaws
+
+[Soups and stews]
+broccoli-cheddar-soup
+chicken-cacciatore
+chicken-tinga
+golden-gazpacho-with-peaches-and-tomatoes
+irish-beef-stew-with-stout
+see also: Braises
+
+[Sour cream]
+avocado-salmon-mousse
+gringo-chicken-enchiladas
+knorr-spinach-dip
+
+[Spice blends and seasonings]
+arabian-baharat
+berbere-spice-mix
+greek-seasoning
+italian-seasoning
+rosemary-salt
+taco-seasoning
+zaatar--levantine-spice-blend
+
+[Spinach]
+breakfast-strata
+knorr-spinach-dip
+spinach-bars
+
+[Stout]
+irish-beef-stew-with-stout
+
+[Tacos, burritos and enchiladas]
+chicken-tinga
+flour-tortillas
+gringo-chicken-enchiladas
+taco-burrito-beef
+taco-seasoning
+
+[Tomatoes]
+blt-pasta
+chicken-cacciatore
+chicken-tinga
+fishermans-shakshuka
+golden-gazpacho-with-peaches-and-tomatoes
+hearty-tomato-basil-meat-sauce
+italian-baked-fish
+marcella-hazans-tomato-sauce-with-onion-and-butter
+
+[Vegetarian]
+artichoke-rice-salad (use vegetable broth, omit shrimp or chicken)
+breakfast-tart-pommes-anna
+broccoli-cheddar-soup
+cabbage-egg-bhurji
+chipotle-coleslaw
+corn-and-black-bean-salad
+corn-pudding
+crispy-asian-cabbage-and-herb-salad (omit fish sauce in dressing)
+golden-gazpacho-with-peaches-and-tomatoes
+marcella-hazans-tomato-sauce-with-onion-and-butter
+mexican-rice (use vegetable stock)
+spinach-bars
+summer-salad-with-escarole-fennel-and-sweet-corn
+sushi-rice
+the-best-pancakes
+
+[Vietnamese and Vietnamese-inspired]
+banh-mi-baguettes
+banh-mi-with-pork-belly-vietnamese-sandwich
+crispy-asian-cabbage-and-herb-salad
+nuoc-cham-vietnamese-dipping-sauce
+vietnamese-style-peanut-dressing
+
+[Walnuts]
+apricot-white-chocolate-scones
+
+[Wine]
+beef-braised-in-red-wine
+chicken-marsala
+easy-wine-cake (optional, see recipe notes)
+
+# ---------- DISH NAMES ----------
+# How it prints = recipe
+
+[DISH NAMES]
+Baguettes, Bánh Mì = banh-mi-baguettes
+Baharat, Arabian = arabian-baharat
+Bánh Mì with Pork Belly = banh-mi-with-pork-belly-vietnamese-sandwich
+Berbere = berbere-spice-mix
+Bhurji, Cabbage Egg = cabbage-egg-bhurji
+BLT Pasta = blt-pasta
+Brownies, GOAT = goat-brownies--greatest-of-all-time
+Cacciatore, Chicken = chicken-cacciatore
+Cake, Easy Wine = easy-wine-cake
+Carbonara, American Spaghetti = american-spaghetti-carbonara
+Ciabatta = ciabatta
+Cobbler, Peach = peach-cobbler
+Coleslaw, Chipotle = chipotle-coleslaw
+Cookies, Ultimate Chocolate Chunk = ultimate-chocolate-chunk-cookies
+Crème Brûlée, Easy = easy-creme-brulee
+Dijon, Chicken = chicken-dijon
+Dill Pickles = dill-pickles
+Egg Roll in a Bowl = egg-roll-in-a-bowl
+Enchiladas, Gringo Chicken = gringo-chicken-enchiladas
+Franks and Beans = franks-and-beans
+Fudge, Devonshire Clotted Cream = devonshire-clotted-cream-fudge
+Gazpacho, Golden, with Peaches and Tomatoes = golden-gazpacho-with-peaches-and-tomatoes
+Glaze, Teriyaki Marinade and = teriyaki-marinade-and-glaze
+Griot, Haitian Pork = haitian-pork-griot
+Hamburger Buns, Poolish = poolish-hamburger-buns
+Hazan’s (Marcella) Tomato Sauce = marcella-hazans-tomato-sauce-with-onion-and-butter
+Hoagie Rolls, Italian Seeded = italian-seeded-submarine-hoagie-rolls
+Jiang You Ji (Soy Sauce Chicken) = jiang-you-ji-soy-sauce-chicken
+Kewpie-Style Mayonnaise = kewpie-style-japanese-mayonnaise
+Knorr Spinach Dip = knorr-spinach-dip
+Shanks, Saba-Braised Lamb = saba-braised-lamb-shanks
+Linguini with Clam Sauce = linguini-with-clam-sauce
+Marsala, Chicken = chicken-marsala
+Meat Sauce, Hearty Tomato-Basil = hearty-tomato-basil-meat-sauce
+Mousse, Avocado Salmon = avocado-salmon-mousse
+Nước Chấm = nuoc-cham-vietnamese-dipping-sauce
+Oyster Crackers, Herbed = herbed-oyster-crackers
+Pancakes, The Best = the-best-pancakes
+Piccata, Chicken = chicken-piccata
+Pikliz = pikliz-spicy-pickled-haitian-slaw
+Pommes Anna Breakfast Tart = breakfast-tart-pommes-anna
+Rosemary Salt = rosemary-salt
+Scones, Apricot White Chocolate = apricot-white-chocolate-scones
+Shakshuka, Fisherman’s = fishermans-shakshuka
+Soy Sauce Chicken (Jiang You Ji) = jiang-you-ji-soy-sauce-chicken
+Stew, Irish Beef, with Stout = irish-beef-stew-with-stout
+Stir Fry Sauce = stir-fry-sauce
+Strata, Breakfast = breakfast-strata
+Submarine Rolls, Italian Seeded = italian-seeded-submarine-hoagie-rolls
+Sushi Rice = sushi-rice
+Sushi-su = sushi-su
+Tartar Sauce = tartar-sauce
+Teriyaki Salmon, Pan-Seared = pan-seared-teriyaki-salmon
+Tinga, Chicken = chicken-tinga
+Tortillas, Flour = flour-tortillas
+Trini-Chinese Chicken = trini-chinese-chicken
+Vinaigrette, Champagne, with Mustard and Shallot = champagne-vinaigrette-with-mustard-and-shallot
+Xiang La Jiang = xiang-la-jiang-fragrant-spicy-sauce
+Za’atar = zaatar--levantine-spice-blend
+
+# ---------- CROSS-REFERENCES ----------
+# Word a reader might try = heading to send them to
+
+[CROSS-REFERENCES]
+Condiments = Sauces and condiments
+Haitian = Caribbean
+Seafood = Fish and seafood
+Slaws = Salads and slaws
+Stews = Soups and stews
+Tex-Mex = Mexican and Tex-Mex
+Trinidadian = Caribbean
+Squash = Butternut squash
+Levantine = Middle Eastern
+Southern = American classics
+Southwestern = Mexican and Tex-Mex
+English = British
+Shellfish = Clams
+Pancetta = Bacon and pancetta
+Seasonings = Spice blends and seasonings
+Hamburgers = Burger buns and sauce
+Bell peppers = Peppers, sweet
+Hot peppers = Chiles
+Meatless = Vegetarian

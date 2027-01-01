@@ -275,7 +275,7 @@ a:hover {
 }
 
 /* ============================= */
-/* Recipe Index */
+/* Contents page */
 /* ============================= */
 
 .index-chapter-heading {
@@ -455,7 +455,7 @@ body:has(.chapter-grid) h1::before {
   background: url("img/crest.svg") center / contain no-repeat;
 }
 
-/* Recipe Index: fill the empty banner with an open cookbook between laurel garlands */
+/* Contents page: fill the empty banner with an open cookbook between laurel garlands */
 #spice-banner:empty {
   display: block;
   width: 100%;
@@ -569,4 +569,151 @@ body:has(.recipe-card):not(:has(.site-nav a[href="8desserts.html"])) h1::before 
 @keyframes rise {
   from { opacity: 0; translate: 0 28px; }
   to   { opacity: 1; translate: 0 0; }
+}
+
+/* ============================= */
+/* A to Z Index                  */
+/* ============================= */
+
+.index-letters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.1em;
+  margin-bottom: 2em;
+  font-family: var(--font-display);
+}
+
+.index-letters a,
+.index-letters span {
+  min-width: 1.35em;
+  text-align: center;
+  text-decoration: none;
+}
+
+.index-letters span {
+  color: var(--card-border);
+}
+
+.az-index {
+  font-size: 0.95em;
+  line-height: 1.45;
+}
+
+.az-index .index-letter {
+  break-after: avoid;
+  margin: 1.4em 0 0.3em;
+  scroll-margin-top: 1em;
+}
+
+.az-index .index-letter:first-child {
+  margin-top: 0;
+}
+
+.az-index ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Two columns under each letter */
+.az-index > ul {
+  columns: 2;
+  column-gap: 2.5em;
+}
+
+/* Hanging indent, so wrapped lines sit under their entry */
+.az-index li {
+  break-inside: avoid;
+  margin: 0;
+  padding: 0.25em 0 0.25em 1.2em;
+  text-indent: -1.2em;
+  overflow-wrap: break-word;
+  scroll-margin-top: 1em;
+}
+
+.az-index li li {
+  padding: 0.05em 0 0.05em 2.4em;
+}
+
+.az-index .index-group {
+  break-inside: auto;
+  padding-left: 0;
+  text-indent: 0;
+}
+
+.az-index .index-keep {
+  break-inside: avoid;
+}
+
+/* When a long list does split, keep at least two recipes on each side */
+.az-index .index-group strong {
+  display: block;
+  break-after: avoid;
+}
+
+.az-index .index-group li {
+  text-indent: -1.2em;
+}
+
+.az-index .index-group:not(.index-keep) li:nth-child(-n + 2) {
+  break-after: avoid;
+}
+
+.az-index .index-group:not(.index-keep) li:nth-last-child(-n + 2) {
+  break-before: avoid;
+}
+
+.az-index strong {
+  font-weight: 600;
+}
+
+.az-index li:target > strong {
+  color: var(--heading-color);
+}
+
+.az-index li a {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+.az-index li a:hover {
+  color: var(--hover-color);
+  text-decoration: underline;
+}
+
+.az-index .index-num,
+.az-index .index-note {
+  color: var(--meta-text-color);
+  font-size: 0.88em;
+}
+
+/* Narrow windows keep both columns; only phones drop to one */
+@media (max-width: 700px) {
+  .az-index > ul {
+    column-gap: 1.25em;
+  }
+}
+
+@media (max-width: 480px) {
+  .az-index > ul {
+    columns: 1;
+  }
+}
+
+@media print {
+  h1,
+  .site-nav {
+    animation: none;
+  }
+
+  .index-letters,
+  .back-top {
+    display: none;
+  }
+
+  .az-index {
+    font-size: 10pt;
+    line-height: 1.3;
+  }
 }
