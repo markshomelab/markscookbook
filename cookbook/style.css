@@ -183,9 +183,9 @@ a:hover {
   font-family: var(--font-display);
   font-style: normal;
   font-weight: 600;
-  font-size: 4.1em;
+  font-size: 3.3em; /* sized to span exactly two lines */
   line-height: 0.85;
-  margin: 0.06em 0.1em 0 0;
+  margin: 0.1em 0.1em 0 0;
   color: var(--heading-color);
 }
 
