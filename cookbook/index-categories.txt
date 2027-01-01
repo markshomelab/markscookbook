@@ -557,10 +557,10 @@ easy-wine-cake (optional, see recipe notes)
 
 [DISH NAMES]
 Baguettes, Bánh Mì = banh-mi-baguettes
-Baharat, Arabian = arabian-baharat
-Bánh Mì with Pork Belly = banh-mi-with-pork-belly-vietnamese-sandwich
-Berbere = berbere-spice-mix
-Bhurji, Cabbage Egg = cabbage-egg-bhurji
+Baharat, Arabian (Middle Eastern Spice Blend) = arabian-baharat
+Bánh Mì with Pork Belly (Vietnamese Sandwich) = banh-mi-with-pork-belly-vietnamese-sandwich
+Berbere (Ethiopian Spice Blend) = berbere-spice-mix
+Bhurji, Cabbage Egg (Indian-Style Scrambled Eggs) = cabbage-egg-bhurji
 BLT Pasta = blt-pasta
 Brownies, GOAT = goat-brownies--greatest-of-all-time
 Cacciatore, Chicken = chicken-cacciatore
@@ -575,6 +575,7 @@ Dijon, Chicken = chicken-dijon
 Dill Pickles = dill-pickles
 Egg Roll in a Bowl = egg-roll-in-a-bowl
 Enchiladas, Gringo Chicken = gringo-chicken-enchiladas
+Fragrant-Spicy Sauce (Xiang La Jiang) = xiang-la-jiang-fragrant-spicy-sauce
 Franks and Beans = franks-and-beans
 Fudge, Devonshire Clotted Cream = devonshire-clotted-cream-fudge
 Gazpacho, Golden, with Peaches and Tomatoes = golden-gazpacho-with-peaches-and-tomatoes
@@ -584,18 +585,18 @@ Hamburger Buns, Poolish = poolish-hamburger-buns
 Hazan’s (Marcella) Tomato Sauce = marcella-hazans-tomato-sauce-with-onion-and-butter
 Hoagie Rolls, Italian Seeded = italian-seeded-submarine-hoagie-rolls
 Jiang You Ji (Soy Sauce Chicken) = jiang-you-ji-soy-sauce-chicken
-Kewpie-Style Mayonnaise = kewpie-style-japanese-mayonnaise
+Kewpie-Style (Japanese) Mayonnaise = kewpie-style-japanese-mayonnaise
 Knorr Spinach Dip = knorr-spinach-dip
 Shanks, Saba-Braised Lamb = saba-braised-lamb-shanks
 Linguini with Clam Sauce = linguini-with-clam-sauce
 Marsala, Chicken = chicken-marsala
 Meat Sauce, Hearty Tomato-Basil = hearty-tomato-basil-meat-sauce
 Mousse, Avocado Salmon = avocado-salmon-mousse
-Nước Chấm = nuoc-cham-vietnamese-dipping-sauce
+Nước Chấm (Vietnamese Dipping Sauce) = nuoc-cham-vietnamese-dipping-sauce
 Oyster Crackers, Herbed = herbed-oyster-crackers
 Pancakes, The Best = the-best-pancakes
 Piccata, Chicken = chicken-piccata
-Pikliz = pikliz-spicy-pickled-haitian-slaw
+Pikliz (Spicy Pickled Haitian Slaw) = pikliz-spicy-pickled-haitian-slaw
 Pommes Anna Breakfast Tart = breakfast-tart-pommes-anna
 Rosemary Salt = rosemary-salt
 Scones, Apricot White Chocolate = apricot-white-chocolate-scones
@@ -606,20 +607,21 @@ Stir Fry Sauce = stir-fry-sauce
 Strata, Breakfast = breakfast-strata
 Submarine Rolls, Italian Seeded = italian-seeded-submarine-hoagie-rolls
 Sushi Rice = sushi-rice
-Sushi-su = sushi-su
+Sushi-su (Seasoned Sushi Vinegar) = sushi-su
 Tartar Sauce = tartar-sauce
 Teriyaki Salmon, Pan-Seared = pan-seared-teriyaki-salmon
 Tinga, Chicken = chicken-tinga
 Tortillas, Flour = flour-tortillas
 Trini-Chinese Chicken = trini-chinese-chicken
 Vinaigrette, Champagne, with Mustard and Shallot = champagne-vinaigrette-with-mustard-and-shallot
-Xiang La Jiang = xiang-la-jiang-fragrant-spicy-sauce
-Za’atar = zaatar--levantine-spice-blend
+Xiang La Jiang (Fragrant-Spicy Sauce) = xiang-la-jiang-fragrant-spicy-sauce
+Za’atar (Levantine Spice Blend) = zaatar--levantine-spice-blend
 
 # ---------- CROSS-REFERENCES ----------
 # Word a reader might try = heading to send them to
 
 [CROSS-REFERENCES]
+Asian = Chinese and Chinese-inspired; Indian; Japanese and Japanese-inspired; Korean; Vietnamese and Vietnamese-inspired
 Condiments = Sauces and condiments
 Haitian = Caribbean
 Seafood = Fish and seafood
